@@ -1,0 +1,12 @@
+
+
+<h1>Home</h1>
+<button (click)="goEjemplo()">Ejemplos</button>
+<div class="contenedor">
+  @for(hola of produc.getProductos(); track hola.id){
+  <div class="producto" (click)="goId(hola.id)">
+    <h2>{{ hola.title }}</h2>
+    <img src="{{ hola.image }}" alt="{{ hola.title }}" />
+  </div>
+  }
+</div>

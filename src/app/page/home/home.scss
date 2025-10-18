@@ -1,0 +1,39 @@
+h1{
+    margin:0.5rem auto;
+    width:fit-content;
+}
+
+button{
+    margin:0 auto 0.8rem auto;
+    display: block;
+    padding:0.2rem 1rem;
+}
+
+.contenedor{
+    display: grid;
+    gap: 1rem;
+    width: 95%;
+    margin: auto;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    margin-bottom: 1rem;
+    .producto{
+        display: flex;
+        flex-direction: column;
+        background: rgb(228, 213, 213);
+        padding: 1rem;
+        &:hover{
+            cursor: pointer;
+            background: rgb(233, 197, 197);
+        }
+        h2{
+            margin:auto auto 1rem auto;
+            text-align: center;
+            max-width: 90%;
+        }
+        img{
+            max-width: 90%;
+            margin: auto;
+            max-height: 10rem;
+        }
+    }
+}
